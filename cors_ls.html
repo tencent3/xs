@@ -15,19 +15,19 @@
   const show = (m) => { log.push(m); out.textContent = log.join('\n'); };
 
   // ======================== 配置区（通常只改这里） ========================
-  const TARGET     = 'https://hema-marketplace.hemaos.com';
-  const COLLECT    = 'https://webhook.site/89ffa93d-d238-4eec-a5ea-a60b5186e1a6';  // 改成你自己的收集端
+  const TARGET     = '';
+  const COLLECT    = '';  // 改成你自己的收集端
 
   // 第一个接口路径（返回 JSON，从中取值）
-  const PATH_1     = '/applyFlow?merchantCode=HM&merchantType=13';
+  const PATH_1     = '';
 
   // 第二个接口路径模板：{v} 会被替换成取到的值
   //   路径段形式: '/b/b/b/{v}'
   //   查询串形式: '/b/b/b?code={v}'   ← 若第二个接口的参数名不同，这里要同步改
-  const PATH_2     = '/enterprise/{v}';
+  const PATH_2     = '';
 
   // 要取的字段名（大小写不敏感；字段埋在数组/多层对象里都能找到）
-  const PARAM_NAME = 'enterpriseCode';
+  const PARAM_NAME = '';
 
   // 可选：若第一个接口需要额外的固定参数，写在这里（没有就留 null）
   //   例: '/a/a/a?type=13'
